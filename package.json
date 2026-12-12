@@ -39,6 +39,6 @@
   "dependencies": {
     "@wppconnect/curve25519": "^1.0.0",
     "long": "^5.3.2",
-    "protobufjs": "^7.6.5"
+    "protobufjs": "^7.6.6"
   }
 }
